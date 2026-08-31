@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <title>Login Page</title>
+</head>
+<body>
+    <div id="container">
+        <div id="left">
+            <div id="logobox">
+                <img src="Logo.png" alt="ZenGeek">
+            </div>
+        </div>
+        
+        <div id="right">
+            <h1>User Login</h1>
+            <div id="loginbox">
+                <div id="loginform">
+                    <input type="text" placeholder="Enter Name" id="ID">
+                    <br><br>
+                    <input type="password" placeholder="Enter Password" id="PSWD">
+                </div>
+                <br>
+                <div id="catsel">
+                    <label for="selection">Select the Category: </label>
+                    <br><br>
+                    <select name="category" id="selection">
+                        <option value="student" id="student">Student</option>
+                        <option value="teacher" id="teacher">Teacher</option>
+                    </select>
+                    <br><br>
+                    <button onclick="login(); return false;">Login</button>
+                    
+                    <br><br>
+                    <p>Don't have an account?</p>
+                    <button id="registerBtn" onclick="openRegistration()">Registration</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegistration()">&times;</span>
+            <h2>Register Here</h2>
+            <br>
+            <input type="text" placeholder="New Username"><br><br>
+            <input type="email" placeholder="Email Address"><br><br>
+            <input type="password" placeholder="Create Password"><br><br>
+            <button onclick="closeRegistration()">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
